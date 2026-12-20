@@ -1,6 +1,6 @@
 {
   "name": "nuvio-subindo-addon",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "license": "UNLICENSED",
   "description": "Nuvio Plugin Repository & Stremio-compatible HTTP Addon providing Indonesian webstream providers with Indonesian subtitle support.",
