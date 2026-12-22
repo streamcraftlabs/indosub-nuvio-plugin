@@ -58,8 +58,9 @@ Semua 13 provider berjalan langsung di perangkat Anda tanpa perlu server tambaha
 2. Masuk ke menu **Settings → Plugins** (atau *Scraper Repositories*).
 3. Pilih **Add Repository**, lalu tempel URL berikut:
    ```text
-   https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/manifest.json
+   https://cdn.jsdelivr.net/gh/streamcraftlabs/indosub-nuvio-plugin@main/manifest.json
    ```
+   *(Alternatif URL GitHub langsung: `https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/manifest.json`)*
 4. Tekan **Save / Refresh**, lalu aktifkan provider yang ingin Anda pakai.
 5. Jika diperlukan penyesuaian per provider (mirror URL, subtitle, atau opsi koneksi/akun yang tersedia), ketuk ikon pengaturan pada masing-masing provider di **Settings → Plugins**.
 6. **Mengaktifkan Subtitle Indonesia otomatis:**
