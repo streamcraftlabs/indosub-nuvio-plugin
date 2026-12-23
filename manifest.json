@@ -1,6 +1,6 @@
 {
   "name": "Nuvio SubIndo Plugin",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Provider terpadu 13 sumber webstream Sub Indo (IDLIX, BlurayUFR, LK21, PusatFilm, Rebahin, LayarAsia, DutaMovie21, Indomax21, Ngefilm21, Savefilm21, Otakudesu, Kuramanime, Samehadaku) dengan subtitle Indonesia bawaan.",
   "author": "streamcraftlabs",
   "scrapers": [
@@ -8,7 +8,7 @@
       "id": "indosub",
       "name": "IndoSub",
       "description": "Provider terpadu 13 sumber Sub Indo (IDLIX, BlurayUFR, LK21, PusatFilm, Rebahin, LayarAsia, DutaMovie21, Indomax21, Ngefilm21, Savefilm21, Otakudesu, Kuramanime, Samehadaku) dengan subtitle Indonesia bawaan.",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "author": "streamcraftlabs",
       "supportedTypes": [
         "movie",
