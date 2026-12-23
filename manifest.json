@@ -1,14 +1,14 @@
 {
   "name": "Nuvio SubIndo Providers",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Koleksi provider webstream Indonesia fokus Film & Series (IDLIX, BlurayUFR, LK21, PusatFilm, DutaMovie21, Savefilm21, Ngefilm21, Indomax21, Rebahin, LayarAsia) & Anime (Kuramanime, Otakudesu, Samehadaku) dengan dukungan Subtitle Indonesia.",
   "author": "Nuvio SubIndo",
   "scrapers": [
     {
       "id": "support",
       "name": "♡ Dukung CraftLab",
-      "description": "Pengingat dukungan mingguan opsional (video 1080p QRIS & Crypto BTC/USDT setiap tanggal 7, 14, 21, 28).",
-      "version": "1.0.4",
+      "description": "Pengingat dukungan mingguan opsional (video 1080p QRIS, Card/PayPal & Crypto BTC/USDT setiap tanggal 7, 14, 21, 28).",
+      "version": "1.0.5",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
