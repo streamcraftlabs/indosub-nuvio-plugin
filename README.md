@@ -1,4 +1,4 @@
-# IndoSub Nuvio Plugin
+# IndoSub Nuvio Plugins
 
 ![Nuvio & Stremio](https://img.shields.io/badge/Nuvio%20%26-Stremio-3B82F6?style=for-the-badge)
 ![Sources](https://img.shields.io/badge/Sources-13%20Sub%20Indo-EF4444?style=for-the-badge)
@@ -6,11 +6,11 @@
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/indosub-nuvio-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/indosub-nuvio-plugin/stargazers)
 [![Lapor Bug & Request](https://img.shields.io/badge/Lapor%20Bug%20%26-Request-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/indosub-nuvio-plugin/issues/new/choose)
 
-Provider terpadu **IndoSub** yang menggabungkan **13 sumber webstream Bahasa Indonesia (Sub Indo)** secara paralel untuk aplikasi **Nuvio** (Mobile, TV, Desktop) maupun **Stremio** dengan dukungan subtitle Indonesia bawaan.
+Koleksi **13 provider webstream Bahasa Indonesia (Sub Indo)** terpisah untuk aplikasi **Nuvio** (Mobile, TV, Desktop) maupun **Stremio** dengan dukungan subtitle Indonesia bawaan dan **1-provider auto Cloud-Sync** untuk supporter.
 
 Mendukung **dua mode instalasi** dari satu repository:
 
-1. **Mode Plugin Repository — 100% Tanpa Server (Direkomendasikan)** — semua 13 sumber berjalan langsung di **Nuvio → Settings → Plugins**, tanpa perlu server tambahan.
+1. **Mode Plugin Repository — 100% Tanpa Server (Direkomendasikan)** — semua 13 provider berjalan langsung & terisolasi di **Nuvio → Settings → Plugins**, tanpa perlu server tambahan.
 2. **Mode HTTP Addon (Opsional — khusus Stremio / Nuvio PlayStore)** — jalankan secara lokal (`npm run serve`) jika Anda ingin memakainya sebagai addon URL di **Stremio** atau **Nuvio versi PlayStore**.
 
 ---
@@ -25,7 +25,7 @@ Jika plugin ini bermanfaat dan membantu Anda menonton dengan nyaman, mohon beri 
 
 Dukung secara instan melalui **E-Wallet / Kartu / Google Pay / Apple Pay / PayPal** *(tanpa perlu bikin akun)*: **[sociabuzz.com/craftlabdigital/tribe](https://sociabuzz.com/craftlabdigital/tribe)**
 
-> **Kode Supporter (Hilangkan pengingat mingguan 30 hari):** Buat kode di **[craftsync.craftsync-worker.workers.dev/support](https://craftsync.craftsync-worker.workers.dev/support)**, tempel di kotak Pesan saat mendukung di SociaBuzz, lalu masukkan kode `CL-XXXXXX` yang sama di **IndoSub → Settings → Kode Supporter**.
+> **Kode Supporter (1-Provider Auto Cloud-Sync):** Buat kode di **[craftsync.craftsync-worker.workers.dev/support](https://craftsync.craftsync-worker.workers.dev/support)**, tempel di kotak Pesan saat mendukung di SociaBuzz, lalu masukkan kode `CL-XXXXXX` yang sama di **SALAH SATU provider saja (Settings → Kode Supporter)** — pengingat mingguan otomatis hilang selama **30 hari** di semua provider lain pada koneksi Anda.
 
 ### Crypto (BTC / USDT)
 
@@ -36,11 +36,11 @@ Dukung secara instan melalui **E-Wallet / Kartu / Google Pay / Apple Pay / PayPa
 
 ---
 
-## Sumber Stream (1 Provider Terpadu)
+## Daftar Provider (13 Sumber Terisolasi)
 
-**IndoSub** otomatis mengarahkan pencarian secara paralel sesuai jenis konten (**Film/Serial TV** vs **Anime**).
+Setiap provider berjalan terpisah sehingga 1 situs yang lambat atau terblokir ISP tidak memperlambat provider lain.
 
-| Sumber | Konten | Dukungan Subtitle Indonesia |
+| Provider | Konten | Dukungan Subtitle Indonesia |
 | :--- | :--- | :--- |
 | **BlurayUFR** | Film & Serial TV (BluRay/WEB-DL) | Soft Sub ID |
 | **DutaMovie21** | Film & Serial TV | Hardsub / Soft Sub ID |
@@ -69,8 +69,8 @@ Dukung secara instan melalui **E-Wallet / Kartu / Google Pay / Apple Pay / PayPa
    https://cdn.jsdelivr.net/gh/streamcraftlabs/indosub-nuvio-plugin@main/manifest.json
    ```
    *(Alternatif URL GitHub langsung: `https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/manifest.json`)*
-4. Tekan **Save / Refresh**, lalu aktifkan **IndoSub**.
-5. Buka **Settings** pada **IndoSub** bila ingin memasukkan **Kode Supporter (`CL-XXXXXX`)**, menyalakan/mematikan sumber tertentu, atau mengatur mirror kustom.
+4. Tekan **Save / Refresh**, lalu aktifkan provider yang diinginkan.
+5. Cukup masukkan **Kode Supporter (`CL-XXXXXX`)** di **Settings salah satu provider saja** untuk menyembunyikan pengingat mingguan di semua provider (auto Cloud-Sync).
 6. **Mengaktifkan Subtitle Indonesia otomatis:**
    - Buka **Settings → Playback**, atur **Preferred Subtitle Language** ke **Indonesian**.
    - Saat video diputar, jika subtitle belum tampil otomatis, ketuk ikon **Subtitle (CC)** di player dan pilih track **Indonesian**.
@@ -95,20 +95,20 @@ Buka **Nuvio → Settings → Addons → Add Addon** (atau Stremio Addons) lalu 
 
 ## Pengaturan Opsional
 
-- **Kode Supporter (`CL-XXXXXX`):** Hilangkan pengingat donasi mingguan selama 30 hari.
-- **Toggle Per Sumber:** Aktifkan atau nonaktifkan masing-masing dari 13 sumber langsung dari **IndoSub → Settings**.
-- **Custom Mirror URL & Koneksi:** Tersedia langsung di menu **Settings** pada **IndoSub**.
+- **Kode Supporter (`CL-XXXXXX`):** Masukkan di **1 provider saja** untuk otomatis menyembunyikan pengingat mingguan selama 30 hari di semua provider.
+- **Custom Mirror URL & Koneksi:** Tersedia langsung di menu **Settings** tiap provider.
+- **Akun IDLIX / Cloudflare Bypass (Opsional):** Tersedia di menu **Settings** provider terkait.
 
 ---
 
 ## Tips & Bantuan
 
 - **Memperbarui Provider:** Buka **Settings → Plugins** di Nuvio lalu tekan **Refresh** pada repository untuk menarik pembaruan terbaru.
-- **Domain Terblokir ISP:** Aktifkan DNS Pribadi atau isi **Mirror Kustom** di **IndoSub → Settings**.
+- **Domain Terblokir ISP:** Aktifkan DNS Pribadi atau isi **Mirror Kustom** di **Settings** provider terkait.
 - **Lapor Bug / Request:** Silakan buat laporan melalui halaman [Issues](https://github.com/streamcraftlabs/indosub-nuvio-plugin/issues).
 
 ---
 
 ## Proyek Lainnya
 
-- **[Global TMDB Nuvio Plugin](https://github.com/streamcraftlabs/nuvio-plugin)** — Plugin terpadu global berbasis TMDB & IMDb hingga kualitas **4K** untuk **Nuvio**.
+- **[Global TMDB Nuvio Plugins](https://github.com/streamcraftlabs/nuvio-plugin)** — Koleksi provider global berbasis TMDB & IMDb hingga kualitas **4K** untuk **Nuvio**.
