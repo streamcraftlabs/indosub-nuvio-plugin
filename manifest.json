@@ -1,6 +1,6 @@
 {
   "name": "Nuvio SubIndo Providers",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "description": "Koleksi 13 provider webstream Indonesia fokus Film & Series (IDLIX, BlurayUFR, LK21, PusatFilm, DutaMovie21, Savefilm21, Ngefilm21, Indomax21, Rebahin, LayarAsia) & Anime (Kuramanime, Otakudesu, Samehadaku) dengan dukungan Subtitle Indonesia.",
   "author": "Nuvio SubIndo",
   "scrapers": [
@@ -8,7 +8,7 @@
       "id": "idlix",
       "name": "IDLIX",
       "description": "Film & Series Sub Indo dari IDLIX dengan mirror dinamis (Majorplay HLS + Soft Sub ID).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -31,7 +31,7 @@
       "id": "blurayufr",
       "name": "BlurayUFR",
       "description": "Film & Series BluRay/WEB-DL kualitas tinggi Sub Indo dari BlurayUFR (Abyss MP4 + Soft Sub ID).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -54,7 +54,7 @@
       "id": "lk21",
       "name": "LK21 & NontonDrama",
       "description": "Film & Series Barat/Asia Sub Indo dari LK21 & NontonDrama (PlayCDN HLS).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -76,7 +76,7 @@
       "id": "pusatfilm",
       "name": "PusatFilm21",
       "description": "Film & Series Sub Indo dari PusatFilm21 (KotakAjaib -> HydraX/Abyss MP4 + Soft Sub ID).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -99,7 +99,7 @@
       "id": "dutamovie",
       "name": "DutaMovie21",
       "description": "Film & Series Barat/Asia Sub Indo dari DutaMovie21 dengan mirror dinamis (Abyss MP4 + Earnvids HLS + Soft Sub ID).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -122,7 +122,7 @@
       "id": "savefilm",
       "name": "Savefilm21",
       "description": "Film & Series Sub Indo dari Savefilm21 dengan mirror dinamis (Abyss MP4 + Earnvids HLS + Soft Sub ID).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -145,7 +145,7 @@
       "id": "ngefilm",
       "name": "Ngefilm21",
       "description": "Film & Series Sub Indo dari Ngefilm21 dengan mirror dinamis (Abyss MP4 + Earnvids HLS + Soft Sub ID).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -168,7 +168,7 @@
       "id": "indomax",
       "name": "Indomax21",
       "description": "Film & Series Sub Indo dari Indomax21 dengan mirror dinamis (Abyss MP4 + Smoothpre HLS + Soft Sub ID).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -191,7 +191,7 @@
       "id": "rebahin",
       "name": "Rebahin",
       "description": "Film & Series Sub Indo dari Rebahin (PlayerX HLS).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -213,7 +213,7 @@
       "id": "layarasia",
       "name": "LayarAsia",
       "description": "Drama Korea, Drama China, Drama Asia & Film Sub Indo dari LayarAsia (Abyss MP4 + Byse HLS + Soft Sub ID).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -236,7 +236,7 @@
       "id": "kuramanime",
       "name": "Kuramanime",
       "description": "Anime Movie & Series Sub Indo dari Kuramanime (KuramaDrive MP4 360p-1080p).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -258,7 +258,7 @@
       "id": "otakudesu",
       "name": "Otakudesu",
       "description": "Anime Movie & Series Sub Indo dari Otakudesu (PixelDrain & KrakenFiles MP4).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
@@ -280,7 +280,7 @@
       "id": "samehadaku",
       "name": "Samehadaku",
       "description": "Anime Movie & Series Sub Indo dari Samehadaku (Blogger MP4 & Mirror HLS).",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
