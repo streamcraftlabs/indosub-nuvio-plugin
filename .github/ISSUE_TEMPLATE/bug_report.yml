@@ -1,0 +1,42 @@
+name: "Lapor Bug / Link Mati"
+description: "Laporkan judul bermasalah, stream error, subtitle tidak muncul, atau bug plugin"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: device
+    attributes:
+      label: "Perangkat"
+      options:
+        - "HP / Tablet Android"
+        - "Android TV / Google TV / STB"
+        - "Desktop / Lainnya"
+    validations:
+      required: true
+  - type: input
+    id: plugin_version
+    attributes:
+      label: "Versi Plugin (opsional)"
+      placeholder: "Contoh: v2.0.2"
+  - type: input
+    id: title_affected
+    attributes:
+      label: "Judul Film / Serial & Episode (opsional)"
+      placeholder: "Contoh: Nama film atau episode yang bermasalah"
+  - type: dropdown
+    id: source
+    attributes:
+      label: "Sumber / Mode yang Bermasalah (opsional)"
+      options:
+        - "Semua / Tidak yakin"
+        - "IndoSub (Plugin Nuvio)"
+        - "HTTP Addon (Stremio / PlayStore)"
+        - "Kode Supporter"
+  - type: textarea
+    id: details
+    attributes:
+      label: "Detail Masalah"
+      description: "Jelaskan pesan error, masalah subtitle, atau langkah untuk memunculkan bug."
+      placeholder: "Contoh: Tidak ada stream / timeout / subtitle tidak muncul..."
+    validations:
+      required: true

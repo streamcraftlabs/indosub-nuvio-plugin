@@ -4,6 +4,7 @@
 ![Sources](https://img.shields.io/badge/Sources-13%20Sub%20Indo-EF4444?style=for-the-badge)
 ![Zero Server](https://img.shields.io/badge/Mode-Tanpa%20Server-10B981?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/indosub-nuvio-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/indosub-nuvio-plugin/stargazers)
+[![Lapor Bug & Request](https://img.shields.io/badge/Lapor%20Bug%20%26-Request-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/indosub-nuvio-plugin/issues/new/choose)
 
 Provider terpadu **IndoSub** yang menggabungkan **13 sumber webstream Bahasa Indonesia (Sub Indo)** secara paralel untuk aplikasi **Nuvio** (Mobile, TV, Desktop) maupun **Stremio** dengan dukungan subtitle Indonesia bawaan.
 
