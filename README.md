@@ -1,16 +1,16 @@
 # IndoSub Nuvio Plugins
 
 ![Nuvio & Stremio](https://img.shields.io/badge/Nuvio%20%26-Stremio-3B82F6?style=for-the-badge)
-![Sources](https://img.shields.io/badge/Sources-13%20Sub%20Indo-EF4444?style=for-the-badge)
+![Sources](https://img.shields.io/badge/Sources-12%20Sub%20Indo-EF4444?style=for-the-badge)
 ![Zero Server](https://img.shields.io/badge/Mode-Tanpa%20Server-10B981?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/indosub-nuvio-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/indosub-nuvio-plugin/stargazers)
 [![Lapor Bug & Request](https://img.shields.io/badge/Lapor%20Bug%20%26-Request-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/indosub-nuvio-plugin/issues/new/choose)
 
-Koleksi **13 provider webstream Bahasa Indonesia (Sub Indo)** terpisah untuk aplikasi **Nuvio** (Mobile, TV, Desktop) maupun **Stremio** dengan dukungan subtitle Indonesia bawaan dan **1-provider auto Cloud-Sync** untuk supporter.
+Koleksi **12 provider webstream Bahasa Indonesia (Sub Indo)** terpisah untuk aplikasi **Nuvio** (Mobile, TV, Desktop) maupun **Stremio** dengan dukungan subtitle Indonesia bawaan dan **1-provider auto Cloud-Sync** untuk supporter.
 
 Mendukung **dua mode instalasi** dari satu repository:
 
-1. **Mode Plugin Repository — 100% Tanpa Server (Direkomendasikan)** — semua 13 provider berjalan langsung & terisolasi di **Nuvio → Settings → Plugins**, tanpa perlu server tambahan.
+1. **Mode Plugin Repository — 100% Tanpa Server (Direkomendasikan)** — semua 12 provider berjalan langsung & terisolasi di **Nuvio → Settings → Plugins**, tanpa perlu server tambahan.
 2. **Mode HTTP Addon (Opsional — khusus Stremio / Nuvio PlayStore)** — jalankan secara lokal (`npm run serve`) jika Anda ingin memakainya sebagai addon URL di **Stremio** atau **Nuvio versi PlayStore**.
 
 ---
@@ -36,7 +36,7 @@ Dukung secara instan melalui **E-Wallet / Kartu / Google Pay / Apple Pay / PayPa
 
 ---
 
-## Daftar Provider (13 Sumber Terisolasi)
+## Daftar Provider (12 Sumber Terisolasi)
 
 Setiap provider berjalan terpisah sehingga 1 situs yang lambat atau terblokir ISP tidak memperlambat provider lain.
 
@@ -50,7 +50,6 @@ Setiap provider berjalan terpisah sehingga 1 situs yang lambat atau terblokir IS
 | **LK21 & NontonDrama** | Film & Serial TV | Hardsub / Soft Sub ID |
 | **Ngefilm21** | Film & Serial TV | Hardsub / Soft Sub ID |
 | **PusatFilm21** | Film & Serial TV | Soft Sub ID |
-| **Rebahin** | Film & Serial TV | Hardsub / Soft Sub ID |
 | **Savefilm21** | Film & Serial TV | Hardsub / Soft Sub ID |
 | **Kuramanime** | Anime TV & Movie | Hardsub Bahasa Indonesia |
 | **Otakudesu** | Anime TV & Movie | Hardsub Bahasa Indonesia |
