@@ -25,7 +25,7 @@ Jika plugin ini bermanfaat dan membantu Anda menonton dengan nyaman, mohon beri 
 
 Dukung secara instan melalui **QRIS**, **ShopeePay**, atau **Crypto** *(aktivasi supporter otomatis)*: **[sociabuzz.com/craftlabdigital/support](https://sociabuzz.com/craftlabdigital/support)**
 
-> **Kode Supporter (1-Provider Auto Cloud-Sync):** Buat kode di **[craftsync.craftsync-worker.workers.dev/support](https://craftsync.craftsync-worker.workers.dev/support)**, tempel di kotak Pesan saat mendukung di SociaBuzz, lalu masukkan kode `CL-XXXXXX` yang sama di **SALAH SATU provider saja (Settings → Kode Supporter)** — pengingat mingguan otomatis hilang selama **30 hari** di semua provider lain pada koneksi Anda.
+> **Kode Supporter (1-Provider Auto Cloud-Sync):** Buat kode di **[craftsync.craftsync-worker.workers.dev/support](https://craftsync.craftsync-worker.workers.dev/support)**, tempel di kotak Pesan saat mendukung di SociaBuzz, lalu masukkan kode `CL-XXXXXX` yang sama di **SALAH SATU provider saja (Settings → Kode Supporter)** — pengingat donasi otomatis hilang selama **30 hari** di semua provider lain pada koneksi Anda.
 
 ---
 
@@ -62,7 +62,7 @@ Setiap provider berjalan terpisah sehingga 1 situs yang lambat atau terblokir IS
    ```
    *(Alternatif URL GitHub langsung: `https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/manifest.json`)*
 4. Tekan **Save / Refresh**, lalu aktifkan provider yang diinginkan.
-5. Cukup masukkan **Kode Supporter (`CL-XXXXXX`)** di **Settings salah satu provider saja** untuk menyembunyikan pengingat mingguan di semua provider (auto Cloud-Sync).
+5. Cukup masukkan **Kode Supporter (`CL-XXXXXX`)** di **Settings salah satu provider saja** untuk menyembunyikan pengingat donasi di semua provider (auto Cloud-Sync).
 6. **Mengaktifkan Subtitle Indonesia otomatis:**
    - Buka **Settings → Playback**, atur **Preferred Subtitle Language** ke **Indonesian**.
    - Saat video diputar, jika subtitle belum tampil otomatis, ketuk ikon **Subtitle (CC)** di player dan pilih track **Indonesian**.
@@ -87,7 +87,7 @@ Buka **Nuvio → Settings → Addons → Add Addon** (atau Stremio Addons) lalu 
 
 ## Pengaturan Opsional
 
-- **Kode Supporter (`CL-XXXXXX`):** Masukkan di **1 provider saja** untuk otomatis menyembunyikan pengingat mingguan selama 30 hari di semua provider.
+- **Kode Supporter (`CL-XXXXXX`):** Masukkan di **1 provider saja** untuk otomatis menyembunyikan pengingat donasi selama 30 hari di semua provider.
 - **Custom Mirror URL & Koneksi:** Tersedia langsung di menu **Settings** tiap provider.
 - **Akun IDLIX / Cloudflare Bypass (Opsional):** Tersedia di menu **Settings** provider terkait.
 
