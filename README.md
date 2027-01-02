@@ -19,20 +19,13 @@ Mendukung **dua mode instalasi** dari satu repository:
 
 Jika plugin ini bermanfaat dan membantu Anda menonton dengan nyaman, mohon beri **⭐ Star** pada repository GitHub ini agar lebih mudah ditemukan pengguna lain.
 
-### Kartu / E-Wallet / Google Pay / PayPal (Instan)
+### SociaBuzz (QRIS, ShopeePay & Crypto)
 
-[![Dukung via SociaBuzz](https://img.shields.io/badge/Dukung-Kartu%20%2F%20E--Wallet%20%2F%20PayPal-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/support)
+[![Dukung via SociaBuzz](https://img.shields.io/badge/Dukung-QRIS%20%2F%20ShopeePay%20%2F%20Crypto-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/support)
 
-Dukung secara instan melalui **E-Wallet / Kartu / Google Pay / Apple Pay / PayPal** *(tanpa perlu bikin akun)*: **[sociabuzz.com/craftlabdigital/support](https://sociabuzz.com/craftlabdigital/support)**
+Dukung secara instan melalui **QRIS**, **ShopeePay**, atau **Crypto** *(aktivasi supporter otomatis)*: **[sociabuzz.com/craftlabdigital/support](https://sociabuzz.com/craftlabdigital/support)**
 
 > **Kode Supporter (1-Provider Auto Cloud-Sync):** Buat kode di **[craftsync.craftsync-worker.workers.dev/support](https://craftsync.craftsync-worker.workers.dev/support)**, tempel di kotak Pesan saat mendukung di SociaBuzz, lalu masukkan kode `CL-XXXXXX` yang sama di **SALAH SATU provider saja (Settings → Kode Supporter)** — pengingat mingguan otomatis hilang selama **30 hari** di semua provider lain pada koneksi Anda.
-
-### Crypto (BTC / USDT)
-
-| Jaringan | Aset | Alamat Wallet | QR Code |
-|---|---|---|---|
-| **Bitcoin** | `BTC` | `bc1qjyghmxasr0rv9yxq9js5wntwv7gxu25dvkagxa` | <img src="assets/btc-qr.png" alt="Bitcoin (BTC) QR Code" width="140"> |
-| **Ethereum (ERC-20) / Arbitrum** | `USDT` | `0x70a2799432e460f9ca67b069184af475686a7a28` | <img src="assets/usdt-erc20-qr.png" alt="USDT Ethereum / Arbitrum QR Code" width="140"> |
 
 ---
 
